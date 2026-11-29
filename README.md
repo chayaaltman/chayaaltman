@@ -1,12 +1,10 @@
 # Hi, I'm Chaya 👋
 
 **Computer Science student at the Hebrew University of Jerusalem.**
-I like building things people actually use: mobile apps, games, and the algorithms that make them work.
+I enjoy learning new things as I go, and I'm good at adapting fast.
 
 - 🚗 Built **[Family Car](https://github.com/chayaaltman/family-car)**, a car-booking app that my family uses every day
 - 🎮 I enjoy game logic and algorithms: move search, procedural generation, simulations
-- 🌐 My apps work in both English and Hebrew, with full right-to-left support
-
 ---
 
 ## 🚀 Featured projects
