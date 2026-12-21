@@ -33,7 +33,18 @@ I enjoy learning new things as I go, and I'm good at adapting fast.
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://github.com/chayaaltman/closet">
+        <img src="https://raw.githubusercontent.com/chayaaltman/closet/main/docs/screenshots/shop-desktop.jpg" width="100%" alt="The Closet shop">
+      </a>
+      <h3><a href="https://github.com/chayaaltman/closet">👗 The Closet</a></h3>
+      A Hebrew/English shop for my barely-worn clothes, with filters, WhatsApp messaging and a password-protected admin page I use from my phone. No server or database: every save is a commit through the GitHub API.
+      <br><br>
+      <b>JavaScript · HTML · CSS · GitHub API · Web Crypto</b>
+      <br><br>
+      🛍️ <a href="https://chayaaltman.github.io/closet/">Live shop</a>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/chayaaltman/chinese-checkers">🔴 Chinese Checkers</a></h3>
       Chinese Checkers for 2–6 players with a recursive search for multi-jump moves, computer players, and saving, replaying and resuming games.
       <br><br>
